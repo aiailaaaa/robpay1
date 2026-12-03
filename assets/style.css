@@ -1,0 +1,29 @@
+* { box-sizing: border-box; margin: 0; padding: 0; font-family: system-ui, -apple-system, sans-serif; }
+body { background: #FAFAFA; color: #111111; font-size: 14px; line-height: 1.5; }
+a { text-decoration: none; color: inherit; }
+
+/* Layout Utama dengan Sidebar */
+.wrapper { display: flex; min-height: 100vh; }
+.sidebar { width: 230px; background: #111111; color: #FFFFFF; padding: 24px 16px; display: flex; flex-direction: column; justify-content: space-between; }
+.sidebar h2 { font-size: 20px; letter-spacing: -0.5px; margin-bottom: 24px; padding-left: 10px; }
+.menu a { display: flex; align-items: center; gap: 10px; padding: 10px 12px; border-radius: 6px; color: #CCCCCC; margin-bottom: 4px; }
+.menu a:hover, .menu a.active { background: #FFFFFF; color: #111111; font-weight: 600; }
+.main { flex: 1; padding: 28px 36px; }
+
+/* Header & Kartu */
+.topbar { display: flex; justify-content: space-between; align-items: center; padding-bottom: 20px; border-bottom: 1px solid #E5E5E5; margin-bottom: 24px; }
+.card { background: #FFFFFF; border: 1px solid #E5E5E5; border-radius: 8px; padding: 20px; margin-bottom: 20px; }
+.grid-3 { display: grid; grid-template-columns: repeat(3, 1fr); gap: 16px; }
+.grid-2 { display: grid; grid-template-columns: repeat(2, 1fr); gap: 16px; }
+
+/* Form, Tombol & Tabel */
+label { display: block; font-weight: 600; margin-bottom: 6px; margin-top: 12px; }
+input, select, textarea { width: 100%; padding: 9px 12px; border: 1px solid #CCCCCC; border-radius: 6px; background: #FFFFFF; color: #111111; }
+button, .btn { display: inline-block; background: #111111; color: #FFFFFF; border: 1px solid #111111; padding: 9px 16px; border-radius: 6px; cursor: pointer; font-weight: 600; margin-top: 14px; }
+.btn-outline { background: #FFFFFF; color: #111111; }
+table { width: 100%; border-collapse: collapse; margin-top: 12px; }
+th, td { text-align: left; padding: 10px 12px; border-bottom: 1px solid #E5E5E5; }
+th { background: #FAFAFA; font-weight: 600; }
+.badge { padding: 3px 8px; border: 1px solid #111111; border-radius: 4px; font-size: 12px; }
+.alert { padding: 10px 14px; border: 1px solid #111111; background: #FFFFFF; border-radius: 6px; margin-bottom: 16px; }
+.dfd-tag { font-size: 12px; color: #555555; margin-bottom: 14px; display: block; }
